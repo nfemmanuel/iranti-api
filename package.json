@@ -1,0 +1,16 @@
+{
+  "name": "iranti-api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.1.15",
+    "typescript": "^5.8.3"
+  }
+}
